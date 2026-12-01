@@ -4,18 +4,28 @@
 
 :star: No programming experience is required.
 
-Previous round of this bounty program: [v1, ended 2018-07-16](https://github.com/fulldecent/erc721/issues/46).
-
 ## Leaderboard
 
 Thank you to all researchers, these are the accepted findings from this bounty program:
 
-| Bug report | Severity     | Researcher     |
-| ---------- | ------------ | -------------- |
-| #242       | Low severity | @sam-at-luther |
-| #299       | Notable      | @awley-del     |
-| #301       | Notable      | @awley-del     |
-| #306       | Low severity | @Toshit99      |
+| Bug report | Severity      | Researcher     |
+| ---------- | ------------- | -------------- |
+| #51        | Notable       | @dafky2000     |
+| [a03db28]  | Notable       | @matbest       |
+| #87        | Notable       | @mg6maciej     |
+| #91        | High severity | @mudgen        |
+| #97        | Notable       | @mg6maciej     |
+| #100       | Notable       | @mg6maciej     |
+| #102       | Notable       | @coburncoburn  |
+| #106       | High severity | @mg6maciej     |
+| #242       | Low severity  | @sam-at-luther |
+| #299       | Notable       | @awley-del     |
+| #301       | Notable       | @awley-del     |
+| #306       | Low severity  | @Toshit99      |
+
+*Reports #51...#106 were accepted under the [v1 bounty program](https://github.com/fulldecent/erc721/issues/46), and severity is shown as rerated with the scale below.*
+
+[a03db28]: https://github.com/fulldecent/erc721/commit/a03db28eb22ad5a3fc17c707152db46166068a1d#commitcomment-29251894
 
 ## Sponsors
 
