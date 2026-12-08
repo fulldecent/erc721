@@ -193,7 +193,8 @@ contract NFToken is
 
   /**
    * @notice The zero address indicates there is no approved address. Throws unless `msg.sender` is
-   * the current NFT owner, or an authorized operator of the current owner.
+   * the current NFT owner, or an authorized operator of the current owner. Throws if `_approved` is
+   * the current owner of the NFT.
    * @dev Set or reaffirm the approved address for an NFT. This function can be changed to payable.
    * @param _approved Address to be approved for the given NFT ID.
    * @param _tokenId ID of the token to be approved.
